@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub PR Lightbox",
+  "version": "1.0.0",
+  "description": "Open images in GitHub PR descriptions and comments in a lightbox with arrow-key navigation.",
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*"],
+      "js": ["content.js"],
+      "css": ["lightbox.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
